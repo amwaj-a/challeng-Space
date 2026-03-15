@@ -1,0 +1,16 @@
+
+@import "tailwindcss";
+@plugin "daisyui";
+ 
+html{
+ /* background-image: url('./assets/home/background-home-desktop.jpg'); */
+ /* background-repeat: no-repeat; */
+ /* background-size: cover; */
+ color: white;
+ margin: 0%;
+ font-family: 'Courier New', Courier, monospace;
+ /* font-family: Verdana, Geneva, Tahoma, sans-serif; */
+}
+body{
+
+}

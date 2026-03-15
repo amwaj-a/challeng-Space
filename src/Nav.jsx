@@ -10,7 +10,7 @@ export default function Nav() {
         font-light
     border-2 border-transparent  self-stretch bg-transparent"
       >
-        <Link to={`/${tit}`} className="bg-transparent">
+        <Link to={tit=='HOME'?'/':`/${tit}`} className="bg-transparent">
           <span className="font-bold">0{num}</span> {tit}
         </Link>
       </li>
@@ -51,7 +51,8 @@ export default function Nav() {
           </div>
           <ul
             tabIndex="-1"
-            className="menu menu-sm dropdown-content bg-gray-800 rounded-box z-1 mt-3 w-52 p-2 shadow"
+            className="menu menu-sm dropdown-content
+             bg-gray-800 rounded-box z-1 mt-3 w-52 p-2 shadow"
           >
             <li>{links("0", "HOME")}</li>
             <li>{links("1", "DESTINATION")}</li>

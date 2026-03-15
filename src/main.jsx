@@ -9,14 +9,15 @@ import { createBrowserRouter, RouterProvider } from "react-router-dom";
 import ErrorPage from "./error-page";
 const router = createBrowserRouter([
   {
-    path: "/home",
+    path: "/",
     element: <Root />,
     errorElement: <ErrorPage />,
   },
   {
     path: "/destination",
     element: <Destination />,
-  }, {
+  },
+  {
     path: "/crew",
     element: <Crew />,
   },

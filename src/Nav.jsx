@@ -4,11 +4,12 @@ export default function Nav() {
   function links(num, tit) {
     return (
       <li
-        className="hover:border-b-white text-base 
+        className="hover:border-b-white text-sm 
         
         font-sans
         font-light
-    border-2 border-transparent  self-stretch bg-transparent"
+    border-2 border-transparent
+      self-stretch bg-transparent"
       >
         <Link to={tit=='HOME'?'/':`/${tit}`} className="bg-transparent">
           <span className="font-bold">0{num}</span> {tit}
@@ -60,16 +61,16 @@ export default function Nav() {
             <li>{links("3", "TECHNOLOGY")}</li>
           </ul>
         </div>
-        <a className="ms-8 text-xl">
+        <a className="hidden md:flex ms-8 text-xl">
           <img src={logo} alt="" />
         </a>
       </div>
       <div className="navbar-center flex-2">
-        <hr className="w-96  text-gray-800 " />
+        <hr className=" w-40 sm:w-96  text-gray-800 " />
       </div>
       <div
         className="navbar-end hidden justify-start
-         lg:flex flex-2 self-stretch"
+         lg:flex flex-5 md:flex-3 self-stretch"
       >
         <ul
           className="menu menu-horizontal  

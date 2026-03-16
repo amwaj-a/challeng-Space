@@ -58,17 +58,20 @@ export default function technology() {
     >
       <Nav />
       <br />
-      <h2 className="m-4 text-2xl ms-7">
+      <h2 className="m-4 sm:text-2xl ms-7">
         {" "}
         <span className="text-gray-500">03 </span> Space launch 101
       </h2>
       <br />
-      <section className="flex justify-evenly p-7">
-        <div className="items-center justify-evenly w-full flex gap-32">
-          <ul className="  flex flex-col gap-7">
+      <section className="flex flex-col-reverse  
+    items-center lg:flex-row justify-evenly p-7">
+        <div className="items-center justify-evenly w-full 
+        flex flex-col sm:flex-col-reverse 
+     lg:flex-row gap-6 lg:gap-32">
+          <ul className="  flex lg:flex-col gap-7">
             {data3.map((e, i) => (
               <li
-                className={`font-light border-gray-500 btn btn-xl p-9 text-4xl btn-circle
+                className={`font-light border-gray-500 mt-3 sm:mt-0 btn sm:btn-xl sm:p-9 sm:text-4xl btn-circle
          bg-transparent ${index === i ? "   text-black  bg-white border-0" : "text-gray-300 border-2"}`}
                 onClick={() => setIndex(i)}
               >
@@ -76,14 +79,14 @@ export default function technology() {
               </li>
             ))}
           </ul>
-          <div className="flex-2"> 
+          <div className="flex-2 flex flex-col items-center  "> 
             
-            <p className="text-gray-500 ">
+            <p className="text-gray-500 my-3 ">
   The terminology...</p>
   <br />
        <h2 className="text-4xl ">    {data3[index].name}</h2> 
        <br />
-       <p className=" text-gray-500 text-justify pe-5">    {data3[index].text}</p>
+       <p className="sm:w-9/12 text-gray-500 text-justify pe-5">    {data3[index].text}</p>
        </div>
         </div>
         <div className="w-full justify-center flex"><img src={data3[index].img} alt="" className="" srcset="" /></div>

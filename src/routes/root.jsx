@@ -17,13 +17,13 @@ export default function root() {
        flex-1 justify-center items-center"
       >
         <div
-          className="text-gray-500 
-      text-green-700 sm:text-red-600   overflow-clip
+          className="text-gray-400 
+         overflow-clip 
        mx-3 px-3 sm:ps-3 sm:ms-6 flex flex-col gap-3
         uppercase "
         >
-          <p className="text-lg sm:text-2xl">So, you want to travel to</p>
-          <h1 className="text-white text-6xl sm:text-9xl">Space</h1>
+          <p className="text-lg sm:text-xl">So, you want to travel to</p>
+          <h1 className="text-white text-5xl sm:text-7xl">Space</h1>
           <p className="text-md sm:text-xl">
             Let’s face it; if you want to go to space, you might as well
             genuinely go to outer space and not hover kind of on the edge of it.
@@ -39,8 +39,8 @@ export default function root() {
           {" "}
           <button
             className="bg-white 
-           text-black  w-60  h-60 btn-circle  
-            text-3xl"
+           text-black w-60  h-60 btn-circle  
+           text-lg sm:text-3xl"
           >
             Explore
           </button>

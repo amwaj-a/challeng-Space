@@ -61,30 +61,35 @@ export default function crew(params) {
   ];
   return (
     <section
-      className=" bg-cover min-h-screen
+      className="bg-[url('../src/assets/crew/background-crew-mobile.jpg')]
+     sm:bg-[url('../src/assets/crew/background-crew-tablet.jpg')] 
+     md:bg-[url('../src/assets/crew/background-crew-desktop.jpg')]
+     bg-cover min-h-screen
                 bg-center bg-no-repeat flex flex-col"
-      style={{ backgroundImage: `url(${bg})` }}
+   
     >
       <Nav />
       <br />
-      <h2 className="m-4 text-2xl ms-7">
+      <h2 className="m-4 sm:text-2xl ms-7">
         {" "}
         <span className="text-gray-500">02 </span> Meet your crew
       </h2>
       <br />
-      <section className="flex   justify-evenly ">
+      <section className="flex flex-col-reverse sm:flex-col 
+    items-center lg:flex-row  justify-evenly ">
       
       {/* <div className="flex-1 border-2"></div> */}
-        <div className="ms-7  px-4 flex-2 flex flex-col  justify-center ">
-        <div className=" h-full flex flex-col justify-center">
-              <h2 className="text-4xl text-gray-500">{data3[index].title}</h2>
-          <h1 className="text-4xl my-3">{data3[index].name}</h1>
+        <div className="ms-7 mb-4  px-4 flex-2 flex flex-col-reverse sm:flex-col  justify-center ">
+        <div className=" h-full flex flex-col items-center lg:items-start
+        justify-center">
+              <h2 className=" sm:text-4xl text-gray-500">{data3[index].title}</h2>
+          <h1 className="text-xl sm:text-4xl my-3">{data3[index].name}</h1>
 
-          <p className="text-justify w-2xl text-gray-400 pe-5">
+          <p className="text-justify sm:w-2xl text-gray-400 pe-5">
             {data3[index].text}
           </p>
         </div>
-          <div className="flex  mt-auto gap-3 p-3 ">
+          <div className="flex justify-center lg:justify-start sm:mb-4  mt-auto gap-3 p-3 ">
             {data3.map((e, i) => (
               <button
                 onClick={() => setindex(i)}
@@ -96,10 +101,11 @@ export default function crew(params) {
                 ${i == index ? `bg-white` : ` border-gray-500 `} `}
               ></button>
             ))}
+            
           </div>
         </div>
         <div className="flex-2 items-center  flex ">
-          <img className=" h-[70vh]" src={data3[index].img} alt="" srcset="" />
+          <img className="h-[40vh] lg:h-[70vh] " src={data3[index].img} alt="" srcset="" />
         </div>
       </section>
     </section>

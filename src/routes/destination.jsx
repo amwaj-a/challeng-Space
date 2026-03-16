@@ -91,23 +91,24 @@ export default function destinatoin(params) {
     >
       <Nav />
       <br />
-          <h2 className="m-4 text-2xl ms-7">
+          <h2 className="m-4 sm:text-2xl ms-7">
         {" "}
         <span className="text-gray-500">01 </span> Pick your destination
       </h2>
       <br />
 
     
-        <section className="flex  justify-center p-7">
+        <section className="flex flex-col lg:flex-row  justify-center p-7">
           
           <div className="flex-2 flex justify-center">
             <img className="w-1/2 " src={data1[index].img} alt="" />
           </div>
-          <div className="flex flex-col text-white flex-2">
-            <div>
+          <div className="flex mt-6 lg:mt-0
+            flex-col text-white flex-2">
+            <div className="flex justify-center ">
               <ul
-                className="flex text-xl
-            mb-6 justify-between w-9/12"
+                className="flex sm:text-xl
+            mb-6 justify-between w-full sm:w-9/12"
               >
                   {data1.map((e, i) => (
                   <li
@@ -124,21 +125,22 @@ export default function destinatoin(params) {
               
               </ul>
             </div>
-            <div className=" w-9/12">
-              <h1 className="text-9xl  ">{data1[index].name}</h1>
-              <p className="text-gray-400 ">{data1[index].details.text}</p> <br />
+            <div className="text-center flex flex-col items-center">
+              <h1 className="text-7xl sm:text-9xl mb-3 ">{data1[index].name}</h1>
+         <div className="sm:w-9/12">  
+            <p className="text-gray-400 text-justify">{data1[index].details.text}</p> <br />
               <hr className="text-gray-600 " />
               <br />
-              <div className="flex justify-between ">
+              <div className="flex justify-between">
                 <div className="flex flex-col">
                   <span className="text-gray-400">AVG. DISTANCE</span>
-                  <span className="text-3xl">{data1[index].details.distance}</span>{" "}
+                  <span className="sm:text-3xl">{data1[index].details.distance}</span>{" "}
                 </div>
                 <div className="flex  flex-col">
                   <span className="text-gray-400">EST. TEAVEL TIME</span>
-                  <span className="text-3xl">{data1[index].details.time}</span>{" "}
+                  <span className=" sm:text-3xl">{data1[index].details.time}</span>{" "}
                 </div>
-              </div>
+              </div></div>
             </div>
           </div>
         </section>
